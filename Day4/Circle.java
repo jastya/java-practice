@@ -1,4 +1,4 @@
-package Day4;
+package day4;
 
 public class Circle implements Shape {
     private double radius;

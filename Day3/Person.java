@@ -1,4 +1,4 @@
-package Day3;
+package day3;
 
 public class Person {
     private int age;

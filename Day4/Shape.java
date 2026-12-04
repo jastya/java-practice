@@ -1,4 +1,4 @@
-package Day4;
+package day4;
 
 public interface Shape {
     double getArea();

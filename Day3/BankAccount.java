@@ -1,4 +1,4 @@
-package Day3;
+package day3;
 
 public class BankAccount {
     private static int accountCounter = 0;
